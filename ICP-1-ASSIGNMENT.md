@@ -46,4 +46,8 @@ https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/31%20I
 https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/32%20BRAKETS%20INSTALLED.png
 https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/33%20INSTALLED%20ALL%20EXTINCTIONS%20IN%20BRACKETS.png
 https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/34%20NODE%20JS%20DOWNLOAD.png
-
+https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/35%20NODE%20JS%20INSTALLATION.png
+https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/36%20NODE%20JS%20COMMAND%20PROMPT.png
+https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/37%20CHECKING%20NODE%20JS%20INSTALLATION.png
+https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/38%20DOWNLOADING%20IONIC.png
+https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/39%20SUCCESSFULL%20INSTALLATION%20OF%20%20NPM.png
