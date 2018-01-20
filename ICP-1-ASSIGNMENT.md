@@ -118,8 +118,7 @@ MY GITHUB : (https://github.com/pondurivenkatesh9/venky-icp1.git)
 
 26.SUCCESSFULL INSTALLATION OF JAVA JDK
 
-![](https://github.com/pondurivenkatesh9/venky-
-icp1/blob/master/DOCUMENTATION/26%20INSTALLED%20JAVA%20JDK%20SUCCESSFULLY.png)
+![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/26%20INSTALLED%20JAVA%20JDK%20SUCCESSFULLY.png)
 
 27.DOWNLOADING ANDROID STUDIO
 
