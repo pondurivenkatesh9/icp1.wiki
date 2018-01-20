@@ -12,4 +12,4 @@ MY GITHUB : (https://github.com/pondurivenkatesh9/venky-icp1.git)
 
 #CREATING GIT HUB ACCOUNT
 
-![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/CREATING%20GITHUB%20ACCOUNT.png) 
+![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/01CREATING%20GITHUB%20ACCOUNT.png) 
