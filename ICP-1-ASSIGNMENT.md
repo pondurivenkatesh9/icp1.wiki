@@ -1,30 +1,30 @@
-##CS5551 ICP 1 ASSIGNMENT
+CS5551 ICP 1 ASSIGNMENT
 
 
->NAME      : VENKATESH PONDURI
+NAME      : VENKATESH PONDURI
 
-<CLASS ID  : 29
+CLASS ID  : 29
 
-"MAIL      : VPB2F@MAIL.UMKC.EDU
+MAIL      : VPB2F@MAIL.UMKC.EDU
 
-;TUTOR     : YUGYUNG LEE
+TUTOR     : YUGYUNG LEE
 
-^MY GITHUB : (https://github.com/pondurivenkatesh9/venky-icp1.git)
+MY GITHUB : (https://github.com/pondurivenkatesh9/venky-icp1.git)
 
 
 
-*1.CREATING GIT HUB ACCOUNT
+1.CREATING GIT HUB ACCOUNT
 
 
 ![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/01%20CREATING%20GITHUB%20ACCOUNT.png) 
 
 
-%2.GITHUB SIGN IN
+2.GITHUB SIGN IN
 
 
 ![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/02%20SIGNING%20IN%20GITHUB.png)
 
-@3.GITHUB HOME PAGE
+3.GITHUB HOME PAGE
 
 ![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/03%20GITHUB%20HOME%20PAGE.png)
 
