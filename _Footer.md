@@ -6,7 +6,7 @@
 
 >creatly 
 
->>webstorm
+>webstorm
 
 >brackets 
 
