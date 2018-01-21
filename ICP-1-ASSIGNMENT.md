@@ -156,7 +156,7 @@ MY GITHUB : (https://github.com/pondurivenkatesh9/venky-icp1.git)
 
 ![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/35%20NODE%20JS%20INSTALLATION.png)
 
-36.NODE JS CMD PROMPT
+36.NODE JS COMMAND PROMPT
 
 ![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/36%20NODE%20JS%20COMMAND%20PROMPT.png)
 
