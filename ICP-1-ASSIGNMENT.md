@@ -3,6 +3,8 @@ CS5551 ICP 1 ASSIGNMENT
 
 NAME      : VENKATESH PONDURI
 
+TEAM      : 9-2
+
 CLASS ID  : 29
 
 MAIL      : VPB2F@MAIL.UMKC.EDU
@@ -11,7 +13,18 @@ TUTOR     : YUGYUNG LEE
 
 MY GITHUB : (https://github.com/pondurivenkatesh9/venky-icp1.git)
 
+------------------------------------------------------------------------
 
+PARTNER   : SUSHMANTH MAKKENA
+
+CLASS ID  : 18
+
+MAIL      : SMZGQ@MAIL.UMKC.EDU
+
+WIKI LINK : https://github.com/sushmanthmakkena/sushmanth-cs5551/wiki/cs5551-assignment-1
+
+-------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------
 
 1.CREATING GIT HUB ACCOUNT
 
