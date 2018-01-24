@@ -131,6 +131,8 @@ WIKI LINK : https://github.com/sushmanthmakkena/sushmanth-cs5551/wiki/cs5551-ass
 
 26.SUCCESSFULL INSTALLATION OF JAVA JDK
 
+      To check the installation of java jdk type javac in command prompt terminal.
+
 ![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/26%20INSTALLED%20JAVA%20JDK%20SUCCESSFULLY.png)
 
 27.DOWNLOADING ANDROID STUDIO
@@ -174,6 +176,8 @@ WIKI LINK : https://github.com/sushmanthmakkena/sushmanth-cs5551/wiki/cs5551-ass
 ![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/36%20NODE%20JS%20COMMAND%20PROMPT.png)
 
 37.CHECKING NODE JS INSTALLATION
+
+    To check the node js installation type 'npm -v' in command prompt, then we will get node js version. 
 
 ![](https://github.com/pondurivenkatesh9/venky-icp1/blob/master/DOCUMENTATION/37%20CHECKING%20NODE%20JS%20INSTALLATION.png)
 
